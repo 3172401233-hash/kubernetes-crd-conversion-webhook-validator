@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kubernetes-crd-conversion-webhook-validator"
+version = "1.0.0"
+description = "Deterministic offline validator for Kubernetes CRD conversion and read/write convergence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["crd_conversion_validator"]
